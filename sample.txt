@@ -1,0 +1,6 @@
+Hello, this is my first file handling program in C.
+I am learning how to read data from a file.
+This file is named sample.txt.
+C language uses FILE pointer for file operations.
+This is the last line of the file.
+This line is added by the C program using append mode.
